@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegancia Árabe - Fragancias Premium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'luxury': ['Playfair Display', 'serif'],
+                        'sans': ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        'gold-primary': '#C19A5B',
+                        'gold-dark': '#8E6F3E',
+                        'luxury-black': '#1A1A1A',
+                        'luxury-cream': '#FDFBF7',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .product-card { transition: all 0.5s ease; }
+        .hidden-card { opacity: 0; transform: scale(0.9); display: none; }
+        .filter-btn.active { background-color: #C19A5B; color: white; box-shadow: 0 10px 15px -3px rgba(193, 154, 91, 0.3); }
+    </style>
+</head>
+<body class="bg-luxury-cream text-luxury-black font-sans scroll-smooth">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-lg border-b border-gold-primary/10">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center h-20">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-gem text-gold-primary text-2xl"></i>
+                <span class="font-luxury text-2xl tracking-tighter">Elegancia Árabe</span>
+            </div>
+            <a href="https://wa.me/TUNUMERO" class="bg-luxury-black text-white px-6 py-2.5 rounded-2xl font-bold hover:bg-gold-primary transition-all flex items-center gap-2">
+                <i class="fab fa-whatsapp"></i> <span class="hidden md:inline">Consultar</span>
+            </a>
+        </div>
+    </nav>
+
+    <header class="pt-32 pb-12 px-6 text-center">
+        <span class="text-gold-dark font-bold tracking-[0.2em] uppercase text-xs">Exclusividad Importada</span>
+        <h1 class="font-luxury text-5xl md:text-7xl mt-4 mb-6 italic">Fragancias que Inspiran</h1>
+        <div class="w-24 h-1 bg-gold-primary mx-auto rounded-full"></div>
+    </header>
+
+    <section class="max-w-7xl mx-auto px-6 mb-16">
+        <div class="flex space-x-4 overflow-x-auto pb-4 justify-start md:justify-center no-scrollbar">
+            <button onclick="filterItems('todos')" class="filter-btn active bg-white px-8 py-3 rounded-2xl shadow-sm font-bold border border-gold-primary/20 transition-all">Todos</button>
+            <button onclick="filterItems('dulce')" class="filter-btn bg-white px-8 py-3 rounded-2xl shadow-sm font-bold border border-gold-primary/20 transition-all">Dulces</button>
+            <button onclick="filterItems('amaderado')" class="filter-btn bg-white px-8 py-3 rounded-2xl shadow-sm font-bold border border-gold-primary/20 transition-all">Amaderados</button>
+            <button onclick="filterItems('unisex')" class="filter-btn bg-white px-8 py-3 rounded-2xl shadow-sm font-bold border border-gold-primary/20 transition-all">Unisex</button>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 pb-32">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12" id="grid">
+            
+            <div class="product-card bg-white rounded-[45px] p-5 shadow-sm hover:shadow-2xl border border-gold-primary/5" data-cat="dulce">
+                <div class="relative rounded-[35px] overflow-hidden aspect-[4/5] bg-gray-100">
+                    <img src="https://i.ibb.co/fYXHKyZn/image.png" class="w-full h-full object-cover shadow-inner">
+                    <div class="absolute top-5 left-5 bg-luxury-black/80 backdrop-blur text-white px-4 py-1.5 rounded-full text-[10px] font-bold tracking-widest uppercase">Tendencia</div>
+                </div>
+                <div class="mt-8 px-2">
+                    <h3 class="font-luxury text-3xl text-center">Yara Lattafa</h3>
+                    <p class="text-gold-dark text-center font-bold text-xs uppercase tracking-widest mt-2 mb-6">Oriental / Vainilla</p>
+                    
+                    <div class="bg-luxury-cream rounded-[30px] p-6 space-y-4 mb-8 border border-gold-primary/5">
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center text-gold-primary shadow-sm"><i class="fas fa-leaf text-xs"></i></div>
+                            <div><p class="text-[10px] text-gray-400 font-bold uppercase">Salida</p><p class="text-sm text-gray-700">Mandarina, Heliotropo</p></div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center text-gold-primary shadow-sm"><i class="fas fa-gem text-xs"></i></div>
+                            <div><p class="text-[10px] text-gray-400 font-bold uppercase">Corazón</p><p class="text-sm text-gray-700">Notas Tropicales, Orquídea</p></div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between bg-luxury-black text-white p-2 rounded-[25px]">
+                        <span class="text-2xl font-bold ml-6">$35.000</span>
+                        <a href="https://wa.me/TUNUMERO" class="bg-gold-primary hover:bg-gold-dark text-white px-8 py-4 rounded-[22px] font-bold transition-all shadow-lg">Pedir</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card bg-white rounded-[45px] p-5 shadow-sm hover:shadow-2xl border border-gold-primary/5" data-cat="amaderado">
+                <div class="relative rounded-[35px] overflow-hidden aspect-[4/5] bg-gray-100">
+                    <img src="https://i.ibb.co/q3nYhJcM/image.png" class="w-full h-full object-cover">
+                </div>
+                <div class="mt-8 px-2 text-center">
+                    <h3 class="font-luxury text-3xl">Asad</h3>
+                    <p class="text-gold-dark font-bold text-xs uppercase tracking-widest mt-2 mb-6">Pimienta / Tabaco</p>
+                    <div class="bg-luxury-cream rounded-[30px] p-6 text-left space-y-4 mb-8">
+                        <p class="text-sm text-gray-600 italic">"Una fragancia potente y masculina con toques de café y pachulí."</p>
+                    </div>
+                    <div class="flex items-center justify-between bg-luxury-black text-white p-2 rounded-[25px]">
+                        <span class="text-2xl font-bold ml-6">$42.500</span>
+                        <a href="https://wa.me/TUNUMERO" class="bg-gold-primary hover:bg-gold-dark text-white px-8 py-4 rounded-[22px] font-bold transition-all shadow-lg">Pedir</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card bg-white rounded-[45px] p-5 shadow-sm hover:shadow-2xl border border-gold-primary/5" data-cat="unisex">
+                <div class="relative rounded-[35px] overflow-hidden aspect-[4/5] bg-gray-100">
+                    <img src="https://i.ibb.co/SXdbzCf3/image.png" class="w-full h-full object-cover">
+                    <div class="absolute top-5 right-5 bg-gold-primary text-white px-4 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-tighter">Premium</div>
+                </div>
+                <div class="mt-8 px-2">
+                    <h3 class="font-luxury text-3xl text-center">Baden Al Oud</h3>
+                    <p class="text-gold-dark text-center font-bold text-xs uppercase tracking-widest mt-2 mb-6">Azafrán / Oud</p>
+                    <div class="bg-luxury-cream rounded-[30px] p-6 mb-8 border border-gold-primary/5">
+                        <p class="text-sm text-gray-700 leading-relaxed text-center">Inspirado en la mística del desierto. Una joya olfativa unisex.</p>
+                    </div>
+                    <div class="flex items-center justify-between bg-luxury-black text-white p-2 rounded-[25px]">
+                        <span class="text-2xl font-bold ml-6">$48.900</span>
+                        <a href="https://wa.me/TUNUMERO" class="bg-gold-primary hover:bg-gold-dark text-white px-8 py-4 rounded-[22px] font-bold transition-all shadow-lg">Pedir</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <a href="https://wa.me/TUNUMERO" class="fixed bottom-10 right-10 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-[0_10px_40px_rgba(37,211,102,0.4)] hover:scale-110 transition-transform z-50">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        function filterItems(category) {
+            const btns = document.querySelectorAll('.filter-btn');
+            btns.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            const cards = document.querySelectorAll('.product-card');
+            cards.forEach(card => {
+                if (category === 'todos' || card.getAttribute('data-cat') === category) {
+                    card.classList.remove('hidden-card');
+                } else {
+                    card.classList.add('hidden-card');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
